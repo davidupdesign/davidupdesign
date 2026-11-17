@@ -4,7 +4,7 @@
 
 - Software Developer @ EI
 - Builds full-stack web apps in React and native macOS apps in Swift
-- Currently working on: macOS music activity app that lives on top of your screen - [RC v0.5.0]
+- Currently working on: macOS music activity app that lives on top of your screen - [RC v0.12.0]
 
 ## <img src="icons/at-sign-cornflower.svg" height="26" align="absmiddle" alt="@" /> Say Hi
 
