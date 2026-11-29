@@ -2,7 +2,7 @@
 
 # Hello World
 
-- Software Developer @ EI
+- Software Developer
 - Builds full-stack web apps in React and native macOS apps in Swift
 - Currently working on: macOS music activity app that lives on top of your screen - [RC v0.12.0]
 
