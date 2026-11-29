@@ -1,6 +1,6 @@
-<img src="assets/banner.gif" width="100%" alt="Pixel-art dusk sky with swaying palm trees and the sun glinting through the leaves">
-
 # Hello World
+
+<img src="assets/banner.gif" width="100%" alt="Pixel-art dusk sky with swaying palm trees and the sun glinting through the leaves">
 
 - Software Developer
 - Builds full-stack web apps in React and native macOS apps in Swift
