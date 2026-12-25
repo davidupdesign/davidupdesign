@@ -3,7 +3,8 @@
 <img src="assets/banner.gif" width="100%" alt="Pixel-art dusk sky with swaying palm trees and the sun glinting through the leaves">
 
 - Software Developer
-- Builds full-stack web apps in React and native macOS apps in Swift
+- Building full-stack web apps in React
+- Learning iOS Development
 
 ## <img src="icons/at-sign-cornflower.svg" height="26" align="absmiddle" alt="@" /> Say Hi
 
